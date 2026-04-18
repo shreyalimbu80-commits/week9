@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<style>
+    .table-container {
+        position: relative;
+        width: 450px;
+        height: 300px;
+        border: 2px solid #D4AF37; /* Gold/Tan border similar to image */
+        background-color: #FFFFE0; /* Light yellow background */
+        font-family: Arial, sans-serif;
+    }
+
+    .header {
+        position: absolute;
+        top: 0;
+        height: 50px;
+        border-bottom: 1px solid #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .cell {
+        position: absolute;
+        border: 1px solid white;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .col1-head { left: 0; width: 150px; }
+    .col1-content { 
+        left: 5px; top: 55px; 
+        width: 145px; height: 240px; 
+        background-color: #ADD8E6; 
+    }
+
+    .col2-head { left: 150px; width: 150px; border-left: 1px solid #000; }
+    .col2-content { 
+        left: 155px; top: 55px; 
+        width: 145px; height: 40px; 
+        background-color: yellow;
+        text-align: right;
+    }
+
+    .col3-head { left: 300px; width: 150px; border-left: 1px solid #000; }
+    .col3-content { 
+        left: 305px; top: 55px; 
+        width: 140px; height: 40px; 
+        background-color: red;
+        text-align: center;
+    }
+
+    .green-content { 
+        left: 155px; top: 100px; 
+        width: 290px; height: 195px; 
+        background-color: green; 
+        color: black;
+
+        ul, ol { margin-top: 10px; padding-left: 25px; }
+    }
+</style>
+<body>
+    <div class="table-container">
+    <div class="header col1-head">Column 1</div>
+    <div class="header col2-head">Column 2</div>
+    <div class="header col3-head">Column 3</div>
+
+    <div class="cell col1-content">
+        A numbered list:
+        <ol>
+            <li>Able</li>
+            <li>Baker</li>
+            <li>Charlie</li>
+            <li>Delta</li>
+            <li>Echo</li>
+        </ol>
+    </div>
+
+    <div class="cell col2-content">B</div>
+
+    <div class="cell col3-content">C</div>
+
+    <div class="cell green-content">
+        An unnumbered list:
+        <ul>
+            <li>Pounds</li>
+            <li>Dollars</li>
+            <li>Euro</li>
+            <li>Yen</li>
+            <li>Roubles</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
